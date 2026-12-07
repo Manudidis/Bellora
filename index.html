@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bellora | Beauty in Every Detail</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">BELLORA<span>.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cart">
+            🛍️ My Cart
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-title">WELCOME TO BELLORA</p>
+
+            <h1>Discover Your Beauty,<br>
+                Express Your Style.</h1>
+
+            <p>
+                Explore our beautiful collection of skincare,
+                makeup and beauty essentials.
+                Because you deserve to glow every day.
+            </p>
+
+            <a href="#products" class="shop-btn">SHOP NOW</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+
+        <h2>Explore Our Collections</h2>
+
+        <p class="subtitle">
+            Everything you need for your beauty journey.
+        </p>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"
+                     alt="Skincare products">
+                <h3>Skincare</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"
+                     alt="Makeup products">
+                <h3>Makeup</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"
+                     alt="Perfume">
+                <h3>Fragrance</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"
+                     alt="Beauty products">
+                <h3>Beauty Essentials</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Products -->
+    <section class="products" id="products">
+
+        <h2>Our Best Sellers</h2>
+
+        <p class="subtitle">
+            Discover your new beauty favourites.
+        </p>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"
+                     alt="Face serum">
+
+                <h3>Hydrating Face Serum</h3>
+                <p>Rs. 2,500</p>
+                <button onclick="addToCart('Hydrating Face Serum', 2500)">
+                    Add to Cart
+                </button>
+            </div>
+
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600"
+                     alt="Lipstick">
+
+                <h3>Luxury Lipstick</h3>
+                <p>Rs. 1,800</p>
+                <button onclick="addToCart('Luxury Lipstick', 1800)">
+                    Add to Cart
+                </button>
+            </div>
+
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"
+                     alt="Perfume">
+
+                <h3>Signature Perfume</h3>
+                <p>Rs. 4,500</p>
+                <button onclick="addToCart('Signature Perfume', 4500)">
+                    Add to Cart
+                </button>
+            </div>
+
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"
+                     alt="Makeup collection">
+
+                <h3>Beauty Makeup Set</h3>
+                <p>Rs. 3,200</p>
+                <button onclick="addToCart('Beauty Makeup Set', 3200)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>About Bellora</h2>
+
+        <p>
+            Bellora is a modern beauty and cosmetics store
+            dedicated to helping everyone feel confident,
+            beautiful and special.
+
+            We bring skincare, makeup, fragrance and beauty
+            essentials together in one place.
+
+            At Bellora, we believe that beauty begins with
+            confidence and self-care.
+        </p>
+
+        <h3>Beauty in Every Detail.</h3>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Stay Connected With Bellora</h2>
+
+        <p>
+            Thank you for choosing Bellora.
+            Your beauty journey starts here.
+        </p>
+
+        <p>Email: hello@bellora.com</p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>BELLORA.</h2>
+
+        <p>Beauty in Every Detail.</p>
+
+        <p>© 2026 Bellora. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
